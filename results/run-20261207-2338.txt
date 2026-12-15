@@ -1,0 +1,31 @@
+2026-12-07 23:38 · 5 runs per model · same question, same tool
+
+  llama3.1:8b     run 1  RIGHT        0.4s  {"city": "Toronto", "unit": "celsius"}
+  llama3.1:8b     run 2  RIGHT        0.4s  {"city": "Toronto", "unit": "celsius"}
+  llama3.1:8b     run 3  RIGHT        0.4s  {"city": "Toronto", "unit": "celsius"}
+  llama3.1:8b     run 4  RIGHT        0.4s  {"city": "Toronto", "unit": "celsius"}
+  llama3.1:8b     run 5  RIGHT        0.4s  {"city": "Toronto", "unit": "celsius"}
+
+  qwen3:8b        run 1  RIGHT        1.6s  {"city": "Toronto", "unit": "celsius"}
+  qwen3:8b        run 2  RIGHT        1.6s  {"city": "Toronto", "unit": "celsius"}
+  qwen3:8b        run 3  RIGHT        1.6s  {"city": "Toronto", "unit": "celsius"}
+  qwen3:8b        run 4  RIGHT        1.6s  {"city": "Toronto", "unit": "celsius"}
+  qwen3:8b        run 5  RIGHT        1.6s  {"city": "Toronto", "unit": "celsius"}
+
+  gpt-oss:20b     run 1  RIGHT        0.7s  {"city": "Toronto", "unit": "celsius"}
+  gpt-oss:20b     run 2  RIGHT        0.6s  {"city": "Toronto", "unit": "celsius"}
+  gpt-oss:20b     run 3  RIGHT        0.6s  {"city": "Toronto", "unit": "celsius"}
+  gpt-oss:20b     run 4  RIGHT        0.6s  {"city": "Toronto", "unit": "celsius"}
+  gpt-oss:20b     run 5  RIGHT        0.6s  {"city": "Toronto", "unit": "celsius"}
+
+  deepseek-r1:8b  run 1  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b  run 2  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b  run 3  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b  run 4  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b  run 5  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+
+Summary
+  llama3.1:8b     RIGHT 5/5
+  qwen3:8b        RIGHT 5/5
+  gpt-oss:20b     RIGHT 5/5
+  deepseek-r1:8b  IGNORED 5/5

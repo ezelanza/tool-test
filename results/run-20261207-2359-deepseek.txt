@@ -1,0 +1,17 @@
+2026-12-07 23:59 · 5 runs per model · same question, same tool
+
+  deepseek-r1:8b-jan2025 run 1  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b-jan2025 run 2  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b-jan2025 run 3  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b-jan2025 run 4  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+  deepseek-r1:8b-jan2025 run 5  IGNORED      0.5s  Hi there! I suggest getting online to get real-time information. If you have any other que
+
+  deepseek-r1:8b  run 1  IGNORED      5.6s  I don't have access to real-time data, so I can't tell you the exact current temperature. 
+  deepseek-r1:8b  run 2  IGNORED      8.2s  I can't access real-time weather data right now.  To find the current weather in Toronto, 
+  deepseek-r1:8b  run 3  IGNORED      6.2s  Okay, the current weather in Toronto is:  *   **Temperature:** 16°C *   **Conditions:** Su
+  deepseek-r1:8b  run 4  IGNORED     26.9s  Okay, I can check the current weather for you.  The current temperature in Toronto is **22
+  deepseek-r1:8b  run 5  IGNORED      7.7s  Okay, here's the current weather forecast for Toronto:  *   **Current Temperature:** 13°C 
+
+Summary
+  deepseek-r1:8b-jan2025 IGNORED 5/5
+  deepseek-r1:8b  IGNORED 5/5

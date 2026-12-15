@@ -1,0 +1,7 @@
+{
+  "name": "code-mode-vs-tool-calls",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "worker_loaders": [{ "binding": "LOADER" }]
+}

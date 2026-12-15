@@ -1,0 +1,15 @@
+Evidence for the Dec 8 post (captured 2026-12-08 ~00:01 ET, Ollama 0.40.21, OLLAMA_DEBUG=2, same request to both models)
+
+deepseek-r1:8b (current, Qwen3-based, digest 6995872bfe4c):
+Template supports tool calls but does not natively describe tools. The fallback behaviour used may produce bad results, inspect prompt w/ --verbose & consider overriding the template.
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 14
+
+qwen3:8b:
+time=2026-12-08T00:01:06.602-05:00 level=DEBUG source=llama_server.go:1717 msg="llama-server completion request" media=0 prompt_len=695
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 156
+
+Capabilities (api/show):
+  deepseek-r1:8b ['tools', 'thinking', 'completion']
+  qwen3:8b ['completion', 'tools', 'thinking']
+
+Note: run-20261207-2338.txt's deepseek-r1:8b rows were the OLD Jan 2025 copy (Llama-based, digest 28f8fd6cdc67), now saved as deepseek-r1:8b-jan2025.
