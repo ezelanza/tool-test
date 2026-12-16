@@ -6,9 +6,11 @@
     "start": "node compare.mjs"
   },
   "dependencies": {
+    "@ai-sdk/amazon-bedrock": "^4.0.226",
     "@ai-sdk/openai-compatible": "^2.0.0",
     "@cloudflare/codemode": "^0.5.9",
     "ai": "^6.0.0",
+    "undici": "^7.30.5",
     "zod": "^4.0.0"
   },
   "devDependencies": {

@@ -1,11 +1,15 @@
 # Code Mode vs tool calls
 
-Ask a model the same question two ways and compare the results:
+An agent that calls tools sends every result back through the model, even when it needs one field. Code Mode sends the model your tools as typed functions instead: the model writes one function that calls them, filters the results and returns only the answer.
 
-- **Tool calls:** the model gets a `getWeather` tool and calls it once per city.
-- **Code Mode:** the model gets one tool that runs code, and writes a single function that calls `getWeather` for every city and picks the warmest.
+This check asks the same question both ways and measures what changes: right answers, model round trips, tool calls, tokens and time.
 
-The question is "Which of Toronto, Montreal and Vancouver is warmest right now, in celsius?". The weather is made up, and Montreal is the warmest, so a model that guesses instead of calling the tool gets caught.
+**The question:** "Which open pull requests have failing checks and no approving review?"
+
+**The tools:** `listPullRequests`, `getChecks(number)` and `getReviews(number)`, over a made-up repository with 12 open pull requests. The results look like real API payloads (titles, branches, timestamps, check runs), so the tokens are realistic. The right answer is 103, 106, 109 and 112, so a model that guesses gets caught.
+
+- **Tool calls:** the model gets the three tools and calls them one by one.
+- **Code Mode:** the model gets one tool that runs code, plus TypeScript declarations of the three tools, and writes a single function.
 
 Code Mode is [Cloudflare's](https://developers.cloudflare.com/agents/tools/codemode/) `@cloudflare/codemode` package (MIT license, experimental). Everything here runs on your machine: the models run on Ollama, and the generated code runs in a local Workers sandbox through `wrangler dev`. You don't need a Cloudflare account.
 
@@ -31,23 +35,27 @@ The first argument is the number of runs per model and mode. The rest are Ollama
 
 If you use an HTTP proxy, add `NO_PROXY='*'` before both commands, so the calls to Ollama and to the Worker stay local.
 
-To try a single question in your browser while `wrangler dev` runs, open `http://127.0.0.1:8787/run?mode=code&model=qwen3:8b`. It returns the answer, the cities the tool was called for, the code the model wrote, the model round trips and the tokens.
+To try one question in your browser while `wrangler dev` runs, open `http://127.0.0.1:8787/run?mode=code&model=qwen3:8b`. It returns the answer, every tool call, the code the model wrote, the model round trips and the tokens.
 
 ## How runs are graded
 
 | Grade | Meaning |
 |---|---|
-| RIGHT | Looked up all three cities and named Montreal |
-| WRONG | Looked up all three cities and named another city |
-| PARTIAL | Looked up only some of the cities |
-| GUESSED | Called no tool, but still named Montreal |
-| NO_TOOL | Called no tool |
+| RIGHT | Checked every pull request and named exactly 103, 106, 109 and 112 |
+| WRONG | Checked every pull request and named other numbers |
+| PARTIAL | Didn't check every pull request |
+| TEXT_CALL | Wrote a tool call as text instead of making it |
+| GUESSED | Called no tool, but still named pull requests |
+| NO_TOOL | Called no tool and named none |
+| TIMEOUT | No answer within 10 minutes (set `LIMIT` in seconds to change it) |
 | ERROR | The request failed, or the generated code didn't run |
 
-`results.json` keeps every run, including the code the model wrote.
+`results.json` keeps every run, including the code each model wrote. `node compare.mjs --regrade` prints the summary again from it.
 
 ## Files
 
-- `src/index.mjs`: the Worker. Same model, same tool, two modes (`/run?mode=tools` or `/run?mode=code`).
+- `src/index.mjs`: the Worker. Same model, same tools, two modes (`/run?mode=tools` or `/run?mode=code`).
+- `src/data.mjs`: the made-up repository.
+- `src/schemas.mjs`: the tools' output types. Code Mode turns them into the TypeScript the model reads. Without them every result is `unknown`, and the model guesses field names.
 - `compare.mjs`: runs the question N times per model and mode, grades each answer and prints a summary.
 - `wrangler.jsonc`: the Worker config. `worker_loaders` is the binding Code Mode's sandbox needs.

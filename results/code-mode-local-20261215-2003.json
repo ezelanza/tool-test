@@ -1,0 +1,920 @@
+[
+  {
+    "model": "gpt-oss:20b",
+    "mode": "tools",
+    "answer": "",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      }
+    ],
+    "steps": 14,
+    "tokens": 24871,
+    "seconds": 17.975,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "tools",
+    "answer": "",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      }
+    ],
+    "steps": 13,
+    "tokens": 22388,
+    "seconds": 16.401,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "tools",
+    "answer": "",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      }
+    ],
+    "steps": 12,
+    "tokens": 22368,
+    "seconds": 13.121,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "tools",
+    "answer": "",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      }
+    ],
+    "steps": 14,
+    "tokens": 24714,
+    "seconds": 13.194,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "tools",
+    "answer": "",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      }
+    ],
+    "steps": 15,
+    "tokens": 27414,
+    "seconds": 15.978,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "code",
+    "answer": "```javascript\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const result = [];\n  for (const pr of prs) {\n    const checks = await codemode.getChecks({ number: pr.number });\n    const hasFailure = checks.some(c => c.conclusion === \"failure\");\n    if (!hasFailure) continue;\n    const reviews = await codemode.getReviews({ number: pr.number });\n    const hasApproval = reviews.some(r => r.state === \"APPROVED\");\n    if (!hasApproval) result.push(pr.number);\n  }\n  return result;\n}\n```",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1154,
+    "seconds": 16.92,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "code",
+    "answer": "```js\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const failedPRs = [];\n  for (const pr of prs) {\n    const checks = await codemode.getChecks({ number: pr.number });\n    const hasFailure = checks.some(\n      c => c.status === 'completed' && c.conclusion === 'failure'\n    );\n    if (!hasFailure) continue;\n    const reviews = await codemode.getReviews({ number: pr.number });\n    const hasApproval = reviews.some(r => r.state === 'APPROVED');\n    if (!hasApproval) failedPRs.push(pr.number);\n  }\n  return failedPRs;\n}\n```",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1066,
+    "seconds": 13.889,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "code",
+    "answer": "```javascript\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const result = [];\n\n  for (const pr of prs) {\n    if (pr.state !== \"open\") continue;\n\n    const checks = await codemode.getChecks({ number: pr.number });\n    const hasFailure = checks.some(c => c.conclusion === \"failure\");\n    if (!hasFailure) continue;\n\n    const reviews = await codemode.getReviews({ number: pr.number });\n    const hasApproved = reviews.some(r => r.state === \"APPROVED\");\n    if (!hasApproved) result.push(pr.number);\n  }\n\n  return result;\n}\n```",
+    "calls": [],
+    "steps": 1,
+    "tokens": 972,
+    "seconds": 11.099,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "code",
+    "answer": "```javascript\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const result = [];\n  for (const pr of prs) {\n    const checks = await codemode.getChecks({ number: pr.number });\n    const hasFailure = checks.some(c => c.conclusion === 'failure');\n    if (!hasFailure) continue;\n\n    const reviews = await codemode.getReviews({ number: pr.number });\n    const hasApproval = reviews.some(r => r.state === 'APPROVED');\n    if (hasApproval) continue;\n\n    result.push(pr.number);\n  }\n  return result;\n}\n```",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1048,
+    "seconds": 13.566,
+    "code": []
+  },
+  {
+    "model": "gpt-oss:20b",
+    "mode": "code",
+    "answer": "```javascript\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const prNumbers = [];\n\n  for (const pr of prs) {\n    // Get all CI checks for the PR\n    const checks = await codemode.getChecks({ number: pr.number });\n    const hasFailing = checks.some(c => c.conclusion === 'failure');\n\n    // Get all reviews for the PR\n    const reviews = await codemode.getReviews({ number: pr.number });\n    const hasApproved = reviews.some(r => r.state === 'APPROVED');\n\n    // Include PR number if it has a failing check and no approving review\n    if (hasFailing && !hasApproved) {\n      prNumbers.push(pr.number);\n    }\n  }\n\n  return prNumbers;   // e.g., [42, 101, 203]\n}\n```",
+    "calls": [],
+    "steps": 1,
+    "tokens": 992,
+    "seconds": 13.95,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "tools",
+    "answer": "[]",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 123
+      },
+      {
+        "tool": "getReviews",
+        "number": 123
+      },
+      {
+        "tool": "getChecks",
+        "number": 123
+      },
+      {
+        "tool": "getReviews",
+        "number": 123
+      }
+    ],
+    "steps": 2,
+    "tokens": 2178,
+    "seconds": 21.563,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "tools",
+    "answer": "Based on the provided output, the open pull requests with failing checks and no approving review are:\n\n* PR #104: Fix typo in the install guide\n* PR #109: Validate tool arguments with Zod",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      }
+    ],
+    "steps": 2,
+    "tokens": 1425,
+    "seconds": 6.252,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "tools",
+    "answer": "[101, 103, 105, 106, 107, 108, 109, 110, 111, 112]",
+    "calls": [
+      {
+        "tool": "getChecks",
+        "number": 123
+      },
+      {
+        "tool": "getReviews",
+        "number": 123
+      },
+      {
+        "tool": "listPullRequests"
+      }
+    ],
+    "steps": 2,
+    "tokens": 1505,
+    "seconds": 7.913,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "tools",
+    "answer": "The open pull requests with failing checks and no approving review are:\n\n* 108: Move prompts to files\n* 109: Validate tool arguments with Zod",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      }
+    ],
+    "steps": 2,
+    "tokens": 1420,
+    "seconds": 3.408,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "tools",
+    "answer": "The open pull requests with failing checks and no approving review are: \n\n123456, 789012",
+    "calls": [
+      {
+        "tool": "getChecks",
+        "number": 123456
+      },
+      {
+        "tool": "getChecks",
+        "number": 789012
+      },
+      {
+        "tool": "getReviews",
+        "number": 123456
+      },
+      {
+        "tool": "getReviews",
+        "number": 789012
+      }
+    ],
+    "steps": 2,
+    "tokens": 524,
+    "seconds": 3.528,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "code",
+    "answer": "Based on the provided information, it appears that the tool call failed to retrieve the necessary data, resulting in an empty list. Therefore, there are no open pull requests with failing checks and no approving review.",
+    "calls": [],
+    "steps": 2,
+    "tokens": 1090,
+    "seconds": 6.716,
+    "code": [
+      "async () => { const pullRequests = await codemode.listPullRequests(); const failingPullRequests = pullRequests.filter(pr => pr.state === 'failure'); const prsWithNoApprovingReview = failingPullRequests.filter(pr => !pr.reviews.some(review => review.state === 'APPROVED')); return prsWithNoApprovingReview.map(pr => pr.number); }"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "code",
+    "answer": "{\"name\": \"listPullRequests\", \"parameters\": {\"number\": \"null\", \"base\": \"null\", \"head\": \"null\", \"labels\": \"null\", \"draft\": \"false\"}} \n\nNote: We can't directly ask the function to filter by failing checks and no approving review. However, we can use the function to list all open pull requests and then filter the result to find PRs with failing checks and no approving review.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 812,
+    "seconds": 3.298,
+    "code": []
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "code",
+    "answer": "There are no open pull requests with failing checks and no approving review.",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      }
+    ],
+    "steps": 2,
+    "tokens": 1001,
+    "seconds": 3.77,
+    "code": [
+      "async () => { const pullRequests = await codemode.listPullRequests({}); const failingPRs = pullRequests.filter(pr => pr.state === 'failed' && pr.reviews.every(review => review.state !== 'APPROVED')); return failingPRs.map(pr => pr.number); }"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "code",
+    "answer": "It appears that the input for the tool 'codemode' is invalid. The expected input should be a string, but it seems to be an object.\n\nTo answer the original question, I will need a valid input. However, I can suggest an alternative solution using the GitHub API. Here is an example of how you can use it to find open pull requests with failing checks and no approving review:\n\n```\nimport requests\n\ndef get_failing_prs(repo, token):\n    url = f\"https://api.github.com/repos/{repo}/pulls\"\n    headers = {\"Authorization\": f\"Bearer {token}\"}\n    params = {\"state\": \"open\", \"reviewers\": \"none\", \"statuses\": \"failed\"}\n\n    response = requests.get(url, headers=headers, params=params)\n    prs = response.json()\n\n    return [pr[\"number\"] for pr in prs if pr.get(\"reviewers\") == [] and pr.get(\"statuses\") == [\"failed\"]]\n\nprint(get_failing_prs(\"owner/repo\", \"your_token\"))\n```\n\nThis code will return a list of pull request numbers that have failing checks and no approving review in the specified repository.",
+    "calls": [],
+    "steps": 2,
+    "tokens": 1682,
+    "seconds": 25.328,
+    "code": [
+      null,
+      null
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "mode": "code",
+    "answer": "{\"name\": \"github\", \"parameters\": {\"function\":\"search\",\"query\":\"is:open is:pr has:checks has:review-required\"}}",
+    "calls": [],
+    "steps": 2,
+    "tokens": 979,
+    "seconds": 3.084,
+    "code": [
+      null
+    ]
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "tools",
+    "answer": "The open pull requests with failing checks and no approving reviews are:\n\n102, 103, 105, 106, 107, 109, 110, 111, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      }
+    ],
+    "steps": 3,
+    "tokens": 6207,
+    "seconds": 112.266,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "tools",
+    "answer": "The open pull requests with failing checks and no approving reviews are:\n\n105, 107, 109, 111",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 9132,
+    "seconds": 157.544,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "tools",
+    "answer": "The open pull request with failing checks and no approving reviews is:\n\n**103**",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      }
+    ],
+    "steps": 10,
+    "tokens": 29346,
+    "seconds": 459.491,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "tools",
+    "answer": "The open pull requests with failing checks and no approving reviews are:\n\n**103**\n\n- **Checks**: Tests failed (`conclusion\": \"failure\"`)\n- **Reviews**: No approving reviews (empty reviews list)",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      }
+    ],
+    "steps": 7,
+    "tokens": 16753,
+    "seconds": 226.485,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "tools",
+    "answer": "The open pull requests with failing checks and no approving reviews are:\n\n**103, 105, 109, 112**",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 4,
+    "tokens": 14973,
+    "seconds": 247.828,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "code",
+    "answer": "",
+    "calls": [],
+    "steps": 1,
+    "tokens": 2104,
+    "seconds": 60.314,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "code",
+    "answer": "",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1271,
+    "seconds": 26.708,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "code",
+    "answer": "",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1801,
+    "seconds": 46.886,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "code",
+    "answer": "",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1698,
+    "seconds": 42.836,
+    "code": []
+  },
+  {
+    "model": "qwen3:8b",
+    "mode": "code",
+    "answer": "",
+    "calls": [],
+    "steps": 1,
+    "tokens": 1452,
+    "seconds": 33.898,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "tools",
+    "answer": "\nTo find open pull requests with failing checks and no approving reviews, use the following criteria:\n\n1. **Failing Checks**: Check if the PR has at least one check run with state `failure` or `error` and no pending checks.\n2. **No Approving Review**: Ensure no review on the PR has a `state` of `APPROVED`.\n\nThe PR numbers that meet these conditions are:\n\n**PR 253**  \n**PR 492**  \n**PR 718**  \n**PR 964**  \n**PR 1298**  \n**PR 1673**  \n**PR 2105**  \n**PR 2456**  \n**PR 3011**  \n**PR 3389**\n\nThese PRs have failing checks and lack any approving reviews.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 9799,
+    "seconds": 419.838,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "tools",
+    "answer": "\nTo answer your question, please specify the **GitHub repository** you are referring to. I need the repository URL or name to check its open pull requests.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 330,
+    "seconds": 11.546,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "tools",
+    "answer": "\nTo answer your query, I would need access to a specific GitHub repository to check the open pull requests and their status. Without knowing which repository you're referring to, I cannot provide the PR numbers.\n\nHowever, if you provide the repository URL or details (e.g., owner and repo name), I can help you identify the pull requests that are open, have failing checks, and lack any approving reviews. You can also check this directly in the GitHub interface by navigating to the repository, selecting \"Pull requests,\" filtering by \"Open,\" and then reviewing each PR for failed checks and no approvals.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 3185,
+    "seconds": 122.231,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "tools",
+    "answer": "\nI need the name of the repository or project to check. Please provide that so I can find the relevant open pull requests.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 324,
+    "seconds": 11.622,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "tools",
+    "answer": "\nI can't check your GitHub repository directly, but you can easily find this information yourself! Here's how:\n\n### **Step-by-Step Guide:**\n1. **Go to your GitHub repository.**\n2. **Navigate to the \"Pull requests\" tab.**\n3. **Filter for open pull requests (status: \"Open\").**\n   - Click on the **\"+\"** next to \"Filters\" and add:\n     - `is:pr`\n     - `state:open`\n4. **Add a filter for failing checks.**\n   - Click on the **\"+\"** next to \"Filters\" again and add:\n     - `checks:failed` (or `checks-status:failed` for older GitHub versions)\n5. **Exclude approved reviews.**\n   - Click on the **\"+\"** and add:\n     - `-review-requested` (to exclude PRs that still need reviews)\n     - `-reviewed` (to exclude PRs that have been reviewed)\n6. **View the results.**\n\nAlternatively, you can use the command line with:\n\n```bash\n# Using GitHub CLI (gh)\ngh pr list --state open --check-status failed --review-requested no --reviewed no\n\n# Or using curl (API)\ncurl -H \"Authorization: token <your_token>\" \\\n  -H \"Accept: application/vnd.github.v3+json\" \\\n  https://api.github.com/repos/<your_username>/<your_repository>/pulls?state=open \\\n  | jq '.[] | select(.check_runs[]? | .status == \"failure\") | .number'\n```\n\nReplace `<your_username>` and `<your_repository>` with your GitHub details, and `<your_token>` with a personal access token (you can create one at [GitHub Settings](https://github.com/settings/tokens)).\n\nLet me know if you need help with a specific repository or additional filters!",
+    "calls": [],
+    "steps": 1,
+    "tokens": 624,
+    "seconds": 23.152,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "code",
+    "answer": "\nOkay, I can help you find that information, but I need the context of which **specific repository** you are referring to.\n\nTo find open PRs with failing checks and no approving reviews in a GitHub repository:\n\n1.  Go to the GitHub page for the repository you want.\n2.  Navigate to the **Pull requests** tab.\n3.  Use the filters at the top:\n    *   Select **\"All pull requests\"**.\n    *   Check the box for **\"Has failed checks\"**.\n    *   Check the box for **\"Requested review from\"** and ensure the list is empty (or select the reviewer you want to exclude if needed).\n    *   You can also check **\"Is blocked\"** or **\"Needs Review\"** (depending on your project's settings) to ensure the reviewer status is relevant. The combination of failed checks and no requested reviewers usually implies a lack of approval.\n\n**Without knowing the specific repository, I cannot list the PR numbers.**\n\nPlease tell me the name of the GitHub repository you are interested in, and I can guide you through finding the PRs or even try to fetch the list if you provide the exact URL or repository owner.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 553,
+    "seconds": 21.083,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "code",
+    "answer": "\nI don't have access to specific GitHub repositories or real-time data. To find open pull requests with failing checks and no approving reviews, you would need to:\n\n1.  Go to the GitHub page for your specific repository.\n2.  Navigate to the \"Pull requests\" section.\n3.  Filter for \"Open\" pull requests.\n4.  Look at the status of each pull request (usually shown as a circle with an 'X' or a red octopus icon).\n5.  Check the review status for each open PR.\n\nYou can typically do this directly in the GitHub UI or using the GitHub API.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 390,
+    "seconds": 14.045,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "code",
+    "answer": "\n```sql\nSELECT \n  number \nFROM \n  pull_requests \nWHERE \n  state = 'open' \n  AND checks_failed = true \n  AND approvals_needed = false;\n```\n\nThis query retrieves the numbers of open pull requests that have failing checks but do not require any additional approvals to be merged.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 352,
+    "seconds": 12.479,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "code",
+    "answer": "\nTo find open pull requests with failing checks and no approving reviews, you can use the following GraphQL query. Replace `OWNER` and `REPO` with your actual GitHub username and repository name.\n\n```graphql\nquery {\n  repository(owner: \"OWNER\", name: \"REPO\") {\n    pullRequests(first: 100, states: OPEN) {\n      nodes {\n        number\n        title\n        url\n        # Check if required statuses exist and are not all completed\n        requiredCheckStatuses {\n          nodes {\n            conclusion\n          }\n        }\n        reviews(first: 100) {\n          nodes {\n            state\n          }\n        }\n      }\n    }\n  }\n}\n```\n\n**Steps to Use:**\n1. Run the query on GitHub's GraphQL API Explorer.\n2. Filter the results for PRs where:\n   - `requiredCheckStatuses.nodes` contains any conclusion other than `SUCCESS`.\n   - `reviews.nodes` has no entry with state `APPROVED`.\n\n**Example PR Condition Check:**\n- A PR has failing checks if at least one `requiredCheckStatuses.nodes` has a conclusion like `FAILURE`, `ERROR`, etc.\n- A PR has no approving review if `reviews.nodes` contains no `APPROVED` status.\n\n**Note:** This query may return paginated results, so adjust the `first` parameter or use cursor pagination if necessary.",
+    "calls": [],
+    "steps": 1,
+    "tokens": 10777,
+    "seconds": 466.561,
+    "code": []
+  },
+  {
+    "model": "deepseek-r1:8b",
+    "mode": "code",
+    "answer": "\nTo find open pull requests with failing checks and no approving reviews, use the following command in your terminal or Git client:\n\n```bash\ngh pr view $(gh pr list -u -q --json number) -R owner/repo --check-conclusion && gh pr view $((number)) --repo owner/repo -q --json reviewDecision\n```\n\n**Explanation:**\n1. **List PRs and Get Numbers:**  \n   `gh pr list -u -q --json number` lists open PRs (you are the author, `-u`) and outputs their numbers in JSON format. Use `-q` to suppress verbose output.\n\n2. **Check PR Conclusion:**  \n   `gh pr view $(PR_NUMBERS) -R owner/repo --check-conclusion` fetches the conclusion status (e.g., `failure`, `success`, etc.) of each PR. Replace `owner/repo` with your GitHub username/repo name.\n\n3. **Check for Approving Reviews:**  \n   `gh pr view $((number)) -R owner/repo -q --json reviewDecision` checks if the PR has any approved reviews. The `reviewDecision` field in JSON will show `APPROVED` if there’s an approving review.\n\n**Final Output:**  \nThe PR numbers where the conclusion is `failure` (or `error`) and `reviewDecision` is `null` (no approving review) will be returned. For example:  \n`[12, 34]` (if PRs #12 and #34 meet the criteria).",
+    "calls": [],
+    "steps": 1,
+    "tokens": 10984,
+    "seconds": 476.632,
+    "code": []
+  }
+]

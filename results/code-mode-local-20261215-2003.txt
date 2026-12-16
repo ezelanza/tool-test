@@ -1,0 +1,48 @@
+gpt-oss:20b     tools run 1  PARTIAL   trips=14 calls=13 tokens=24871 17.975s  
+gpt-oss:20b     tools run 2  PARTIAL   trips=13 calls=12 tokens=22388 16.401s  
+gpt-oss:20b     tools run 3  PARTIAL   trips=12 calls=11 tokens=22368 13.121s  
+gpt-oss:20b     tools run 4  PARTIAL   trips=14 calls=13 tokens=24714 13.194s  
+gpt-oss:20b     tools run 5  PARTIAL   trips=15 calls=14 tokens=27414 15.978s  
+gpt-oss:20b     code  run 1  NO_TOOL   trips=1 calls=0 tokens=1154 16.92s  ```javascript async () => { const prs = await codemode.listPullRequest
+gpt-oss:20b     code  run 2  NO_TOOL   trips=1 calls=0 tokens=1066 13.889s  ```js async () => { const prs = await codemode.listPullRequests({}); c
+gpt-oss:20b     code  run 3  NO_TOOL   trips=1 calls=0 tokens=972 11.099s  ```javascript async () => { const prs = await codemode.listPullRequest
+gpt-oss:20b     code  run 4  NO_TOOL   trips=1 calls=0 tokens=1048 13.566s  ```javascript async () => { const prs = await codemode.listPullRequest
+gpt-oss:20b     code  run 5  GUESSED   trips=1 calls=0 tokens=992 13.95s  ```javascript async () => { const prs = await codemode.listPullRequest
+llama3.1:8b     tools run 1  PARTIAL   trips=2 calls=5 tokens=2178 21.563s  []
+llama3.1:8b     tools run 2  PARTIAL   trips=2 calls=1 tokens=1425 6.252s  Based on the provided output, the open pull requests with failing chec
+llama3.1:8b     tools run 3  PARTIAL   trips=2 calls=3 tokens=1505 7.913s  [101, 103, 105, 106, 107, 108, 109, 110, 111, 112]
+llama3.1:8b     tools run 4  PARTIAL   trips=2 calls=1 tokens=1420 3.408s  The open pull requests with failing checks and no approving review are
+llama3.1:8b     tools run 5  PARTIAL   trips=2 calls=4 tokens=524 3.528s  The open pull requests with failing checks and no approving review are
+llama3.1:8b     code  run 1  NO_TOOL   trips=2 calls=0 tokens=1090 6.716s  Based on the provided information, it appears that the tool call faile
+llama3.1:8b     code  run 2  TEXT_CALL trips=1 calls=0 tokens=812 3.298s  {"name": "listPullRequests", "parameters": {"number": "null", "base": 
+llama3.1:8b     code  run 3  PARTIAL   trips=2 calls=1 tokens=1001 3.77s  There are no open pull requests with failing checks and no approving r
+llama3.1:8b     code  run 4  NO_TOOL   trips=2 calls=0 tokens=1682 25.328s  It appears that the input for the tool 'codemode' is invalid. The expe
+llama3.1:8b     code  run 5  TEXT_CALL trips=2 calls=0 tokens=979 3.084s  {"name": "github", "parameters": {"function":"search","query":"is:open
+qwen3:8b        tools run 1  PARTIAL   trips=3 calls=3 tokens=6207 112.266s  The open pull requests with failing checks and no approving reviews ar
+qwen3:8b        tools run 2  WRONG     trips=3 calls=13 tokens=9132 157.544s  The open pull requests with failing checks and no approving reviews ar
+qwen3:8b        tools run 3  PARTIAL   trips=10 calls=9 tokens=29346 459.491s  The open pull request with failing checks and no approving reviews is:
+qwen3:8b        tools run 4  PARTIAL   trips=7 calls=6 tokens=16753 226.485s  The open pull requests with failing checks and no approving reviews ar
+qwen3:8b        tools run 5  WRONG     trips=4 calls=18 tokens=14973 247.828s  The open pull requests with failing checks and no approving reviews ar
+qwen3:8b        code  run 1  NO_TOOL   trips=1 calls=0 tokens=2104 60.314s  
+qwen3:8b        code  run 2  NO_TOOL   trips=1 calls=0 tokens=1271 26.708s  
+qwen3:8b        code  run 3  NO_TOOL   trips=1 calls=0 tokens=1801 46.886s  
+qwen3:8b        code  run 4  NO_TOOL   trips=1 calls=0 tokens=1698 42.836s  
+qwen3:8b        code  run 5  NO_TOOL   trips=1 calls=0 tokens=1452 33.898s  
+deepseek-r1:8b  tools run 1  NO_TOOL   trips=1 calls=0 tokens=9799 419.838s   To find open pull requests with failing checks and no approving revie
+deepseek-r1:8b  tools run 2  NO_TOOL   trips=1 calls=0 tokens=330 11.546s   To answer your question, please specify the **GitHub repository** you
+deepseek-r1:8b  tools run 3  NO_TOOL   trips=1 calls=0 tokens=3185 122.231s   To answer your query, I would need access to a specific GitHub reposi
+deepseek-r1:8b  tools run 4  NO_TOOL   trips=1 calls=0 tokens=324 11.622s   I need the name of the repository or project to check. Please provide
+deepseek-r1:8b  tools run 5  NO_TOOL   trips=1 calls=0 tokens=624 23.152s   I can't check your GitHub repository directly, but you can easily fin
+deepseek-r1:8b  code  run 1  NO_TOOL   trips=1 calls=0 tokens=553 21.083s   Okay, I can help you find that information, but I need the context of
+deepseek-r1:8b  code  run 2  NO_TOOL   trips=1 calls=0 tokens=390 14.045s   I don't have access to specific GitHub repositories or real-time data
+deepseek-r1:8b  code  run 3  NO_TOOL   trips=1 calls=0 tokens=352 12.479s   ```sql SELECT number FROM pull_requests WHERE state = 'open' AND chec
+deepseek-r1:8b  code  run 4  NO_TOOL   trips=1 calls=0 tokens=10777 466.561s   To find open pull requests with failing checks and no approving revie
+deepseek-r1:8b  code  run 5  NO_TOOL   trips=1 calls=0 tokens=10984 476.632s   To find open pull requests with failing checks and no approving revie
+
+Summary: right answers out of 5, then averages per run (model round trips, tool calls, tokens, seconds)
+  gpt-oss:20b     tools: 0/5 right, 14 trips, 13 calls, 24351 tokens, 15s  |  code: 0/5 right, 1 trips, 0 calls, 1046 tokens, 14s
+  llama3.1:8b     tools: 0/5 right, 2 trips, 3 calls, 1410 tokens, 9s  |  code: 0/5 right, 2 trips, 0 calls, 1113 tokens, 8s
+  qwen3:8b        tools: 0/5 right, 5 trips, 10 calls, 15282 tokens, 241s  |  code: 0/5 right, 1 trips, 0 calls, 1665 tokens, 42s
+  deepseek-r1:8b  tools: 0/5 right, 1 trips, 0 calls, 2852 tokens, 118s  |  code: 0/5 right, 1 trips, 0 calls, 4611 tokens, 198s
+
+Every run, with the code each model wrote: results.json
