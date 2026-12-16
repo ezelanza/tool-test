@@ -1,1 +1,0 @@
-gpt-oss:20b     tools run 1  PARTIAL   trips=13 calls=12 tokens=22801 perTrip=[224,1219,1378,1440,1599,1691,1850,1880,2039,2069,2230,2260,2419] toolData=5941 17.149s  

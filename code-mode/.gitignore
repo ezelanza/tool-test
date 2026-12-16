@@ -2,3 +2,4 @@ node_modules/
 .wrangler/
 results.json
 .dev.vars
+run-*.txt
