@@ -63,6 +63,8 @@ To try one question in your browser while `wrangler dev` runs, open `http://127.
 | TIMEOUT | No answer within 10 minutes (set `LIMIT` in seconds to change it) |
 | ERROR | The request failed, or the generated code didn't run |
 
+Every model call has a 4,096-token output limit and is cancelled when the run times out: a model stuck in a loop otherwise keeps generating and blocks every request behind it.
+
 Both modes get the same system prompt: answer in English, and end with a line `ANSWER:` followed by the numbers. The grader reads only that line.
 
 `results.json` keeps every run, including the code each model wrote. `node compare.mjs --regrade` prints the summary again from it.

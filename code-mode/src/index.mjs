@@ -76,7 +76,8 @@ export default {
 
     const t = Date.now();
     try {
-      const r = await generateText({ model, system: SYSTEM, prompt: QUESTION, tools, stopWhen: stepCountIs(30) });
+      const r = await generateText({ model, system: SYSTEM, prompt: QUESTION, tools, stopWhen: stepCountIs(30), maxOutputTokens: 4096, abortSignal: req.signal });
+      // maxOutputTokens: a model stuck in a loop otherwise generates until the server is restarted, and blocks every request behind it
       const code = r.steps.flatMap((s) => s.toolCalls).filter((c) => c.toolName === "codemode").map((c) => c.input?.code);
       return Response.json({
         mode, answer: r.text, calls, steps: r.steps.length,

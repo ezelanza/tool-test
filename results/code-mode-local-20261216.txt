@@ -1,0 +1,50 @@
+# Runs 1: gpt-oss:20b and llama3.1:8b (Ollama 0.40.21, no output cap)
+gpt-oss:20b     tools run 1  PARTIAL   trips=13 calls=12 tokens=22801 perTrip=[224,1219,1378,1440,1599,1691,1850,1880,2039,2069,2230,2260,2419] toolData=5941 17.149s  
+gpt-oss:20b     tools run 2  PARTIAL   trips=25 calls=23 tokens=60263 perTrip=[224,1219,1378,1440,1599,1691,1850,1880,2039,2069,2230,2260,2419,2482,2641,2703,2862,2951,3013,3172,3202,3361,3425,3585,3647] toolData=8572 30.23s  
+gpt-oss:20b     tools run 3  WRONG     trips=18 calls=17 tokens=42185 perTrip=[224,1219,1378,1537,1696,1855,2016,2175,2334,2493,2652,2811,2971,3130,3192,3284,3314,3344] toolData=8576 30.076s  
+gpt-oss:20b     tools run 4  RIGHT     trips=27 calls=25 tokens=69134 perTrip=[224,1219,1378,1440,1599,1691,1850,1880,2039,2069,2230,2260,2419,2482,2641,2703,2862,2951,3110,3140,3299,3363,3523,3585,3744,3805,3867] toolData=9096 52.006s  ANSWER: 103,106,109,112
+gpt-oss:20b     tools run 5  ERROR     trips=- calls=17 tokens=- perTrip=[] toolData=- 62.29s  Failed after 3 attempts. Last error: error parsing tool call: raw='We 
+gpt-oss:20b     code  run 1  NO_TOOL   trips=1 calls=0 tokens=1506 perTrip=[593] toolData=0 45.495s  async () => { const prs = await codemode.listPullRequests({}); const r
+gpt-oss:20b     code  run 2  NO_TOOL   trips=1 calls=0 tokens=1583 perTrip=[593] toolData=0 25.497s  async () => { const prs = await codemode.listPullRequests({}); const r
+gpt-oss:20b     code  run 3  NO_TOOL   trips=1 calls=0 tokens=1323 perTrip=[593] toolData=0 18.566s  async () => { const prs = await codemode.listPullRequests({}); const f
+gpt-oss:20b     code  run 4  NO_TOOL   trips=1 calls=0 tokens=1463 perTrip=[593] toolData=0 22.68s  async () => { const prs = await codemode.listPullRequests({}); const r
+gpt-oss:20b     code  run 5  RIGHT     trips=3 calls=19 tokens=4148 perTrip=[593,643,846] toolData=28 55.205s  The open pull requests that have failing checks and do not have an app
+llama3.1:8b     tools run 1  PARTIAL   trips=2 calls=1 tokens=1414 perTrip=[285,1089] toolData=3054 1.373s  ANSWER: 104,106,107,109,111
+llama3.1:8b     tools run 2  PARTIAL   trips=2 calls=4 tokens=574 perTrip=[285,196] toolData=8 3.328s  ANSWER: 123456,789012
+llama3.1:8b     tools run 3  PARTIAL   trips=2 calls=1 tokens=1426 perTrip=[285,1089] toolData=3054 1.793s  ANSWER: 101,102,103,104,105,106,107,108,109,110,111,112
+llama3.1:8b     tools run 4  PARTIAL   trips=2 calls=1 tokens=1410 perTrip=[285,1089] toolData=3054 1.208s  ANSWER: 101,103,105,107
+llama3.1:8b     tools run 5  PARTIAL   trips=2 calls=3 tokens=1505 perTrip=[285,1135] toolData=3058 5.41s  ANSWER: 101,102,103,104,105,106,107,108,109,110,111,112
+llama3.1:8b     code  run 1  TEXT_CALL trips=6 calls=0 tokens=3512 perTrip=[744,204,357,510,632,754] toolData=0 13.438s  To find the open pull requests with failing checks and no approving re
+llama3.1:8b     code  run 2  PARTIAL   trips=3 calls=1 tokens=1887 perTrip=[744,299,512] toolData=0 11.819s  ANSWER: 1234, 5678
+llama3.1:8b     code  run 3  NO_TOOL   trips=10 calls=0 tokens=6927 perTrip=[744,205,311,437,571,605,713,830,947,1064] toolData=0 19.159s  ANSWER: 123,456,789
+llama3.1:8b     code  run 4  NO_TOOL   trips=2 calls=0 tokens=1016 perTrip=[744,222] toolData=0 2.184s  ANSWER: 12345,67890,11111
+llama3.1:8b     code  run 5  NO_TOOL   trips=5 calls=0 tokens=2447 perTrip=[744,210,330,450,570] toolData=0 5.856s  ANSWER: 1234,5678,9012
+
+# Runs 2: qwen3:8b and deepseek-r1:8b (Ollama 0.40.22, maxOutputTokens 4096 after a runaway generation in runs 1)
+qwen3:8b        tools run 1  WRONG     trips=4 calls=25 tokens=14953 perTrip=[259,1446,3569,4233] toolData=9096 329.368s  ANSWER: 103,105,106,107
+qwen3:8b        tools run 2  WRONG     trips=3 calls=25 tokens=10403 perTrip=[259,1446,4225] toolData=9096 257.504s  ANSWER:
+qwen3:8b        tools run 3  WRONG     trips=3 calls=13 tokens=8397 perTrip=[259,1446,3569] toolData=8325 191.24s  ANSWER: 102,103,104,105,106,107,108,109,110,111,112
+qwen3:8b        tools run 4  WRONG     trips=3 calls=13 tokens=11051 perTrip=[259,1446,3569] toolData=8325 325.732s  ANSWER: 102,105,107,109,111,112
+qwen3:8b        tools run 5  WRONG     trips=3 calls=13 tokens=8173 perTrip=[259,1446,3569] toolData=8325 161.627s  The pull requests with failing checks are 102, 105, 107, 109, 110, 111
+qwen3:8b        code  run 1  NO_TOOL   trips=1 calls=0 tokens=1840 perTrip=[594] toolData=0 68.727s  
+qwen3:8b        code  run 2  NO_TOOL   trips=1 calls=0 tokens=1390 perTrip=[594] toolData=0 42.327s  async () => { const prs = await codemode.listPullRequests({}); const r
+qwen3:8b        code  run 3  NO_TOOL   trips=1 calls=0 tokens=1556 perTrip=[594] toolData=0 50.71s  async () => { const openPRs = await codemode.listPullRequests({}); con
+qwen3:8b        code  run 4  NO_TOOL   trips=1 calls=0 tokens=1423 perTrip=[594] toolData=0 42.927s  
+qwen3:8b        code  run 5  NO_TOOL   trips=1 calls=0 tokens=1569 perTrip=[594] toolData=0 51.786s  
+deepseek-r1:8b  tools run 1  NO_TOOL   trips=1 calls=0 tokens=472 perTrip=[45] toolData=0 21.853s   To answer your query, I would need access to a specific GitHub reposi
+deepseek-r1:8b  tools run 2  NO_TOOL   trips=1 calls=0 tokens=4141 perTrip=[45] toolData=0 222.31s  
+deepseek-r1:8b  tools run 3  NO_TOOL   trips=1 calls=0 tokens=656 perTrip=[45] toolData=0 30.806s   To determine which open pull requests have failing checks and no appr
+deepseek-r1:8b  tools run 4  NO_TOOL   trips=1 calls=0 tokens=568 perTrip=[45] toolData=0 27.103s   I don't have direct access to GitHub repositories to fetch the curren
+deepseek-r1:8b  tools run 5  NO_TOOL   trips=1 calls=0 tokens=452 perTrip=[45] toolData=0 20.477s   To determine which open pull requests have failing checks and no appr
+deepseek-r1:8b  code  run 1  NO_TOOL   trips=1 calls=0 tokens=4141 perTrip=[45] toolData=0 224.573s  
+deepseek-r1:8b  code  run 2  NO_TOOL   trips=1 calls=0 tokens=4141 perTrip=[45] toolData=0 219.766s  
+deepseek-r1:8b  code  run 3  NO_TOOL   trips=1 calls=0 tokens=4141 perTrip=[45] toolData=0 218.626s  
+deepseek-r1:8b  code  run 4  NO_TOOL   trips=1 calls=0 tokens=4141 perTrip=[45] toolData=0 221.911s  
+deepseek-r1:8b  code  run 5  NO_TOOL   trips=1 calls=0 tokens=4141 perTrip=[45] toolData=0 221.44s  
+
+
+Summary: right answers out of 5, then averages per run (model round trips, tool calls, tokens, seconds)
+  gpt-oss:20b     tools: 1/5 right, 17 trips, 19 calls, 38877 tokens (38128 in), 6437 chars of tool data to the model, 38s  |  code: 1/5 right, 1 trips, 4 calls, 2005 tokens (891 in), 6 chars of tool data to the model, 33s
+  llama3.1:8b     tools: 0/5 right, 2 trips, 2 calls, 1266 tokens (1205 in), 2446 chars of tool data to the model, 3s  |  code: 0/5 right, 5 trips, 0 calls, 3158 tokens (2891 in), 0 chars of tool data to the model, 10s
+  qwen3:8b        tools: 0/5 right, 3 trips, 18 calls, 10595 tokens (6252 in), 8633 chars of tool data to the model, 253s  |  code: 0/5 right, 1 trips, 0 calls, 1556 tokens (594 in), 0 chars of tool data to the model, 51s
+  deepseek-r1:8b  tools: 0/5 right, 1 trips, 0 calls, 1258 tokens (45 in), 0 chars of tool data to the model, 65s  |  code: 0/5 right, 1 trips, 0 calls, 4141 tokens (45 in), 0 chars of tool data to the model, 221s
