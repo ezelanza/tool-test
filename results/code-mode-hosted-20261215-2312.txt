@@ -1,0 +1,26 @@
+bedrock:us.anthropic.claude-sonnet-5-5 tools run 1  RIGHT     trips=3 calls=25 tokens=11132 perTrip=[687,2087,6509] toolData=9096 11.341s  Four open PRs have a failing check and no approving review: 103, 106, 
+bedrock:us.anthropic.claude-sonnet-5-5 tools run 2  RIGHT     trips=3 calls=25 tokens=11026 perTrip=[687,2087,6509] toolData=9096 10.99s  Four open PRs have a failing check and no approving review: 103, 106, 
+bedrock:us.anthropic.claude-sonnet-5-5 tools run 3  RIGHT     trips=3 calls=25 tokens=11137 perTrip=[687,2087,6509] toolData=9096 10.948s  PRs 103, 106, 109 and 112 have a failing check and no approving review
+bedrock:us.anthropic.claude-sonnet-5-5 tools run 4  RIGHT     trips=3 calls=25 tokens=10781 perTrip=[687,2087,6509] toolData=9096 9.206s  Four open PRs have a failing check and no approving review: 103, 106, 
+bedrock:us.anthropic.claude-sonnet-5-5 tools run 5  RIGHT     trips=3 calls=25 tokens=11058 perTrip=[687,2087,6509] toolData=9096 11.177s  Four open PRs have a failing check and no approving review: 103, 106, 
+bedrock:us.anthropic.claude-sonnet-5-5 code  run 1  RIGHT     trips=2 calls=25 tokens=4136 perTrip=[1263,2479] toolData=2286 3.709s  Failing checks and no approval: 103, 106, 109, 112. - **103:** the tes
+bedrock:us.anthropic.claude-sonnet-5-5 code  run 2  RIGHT     trips=2 calls=25 tokens=4174 perTrip=[1263,2491] toolData=2346 3.514s  Failing checks and no approval: 103, 106, 109, 112. - **103:** the tes
+bedrock:us.anthropic.claude-sonnet-5-5 code  run 3  RIGHT     trips=2 calls=25 tokens=4213 perTrip=[1263,2491] toolData=2346 3.701s  PRs 103, 106, 109 and 112 each have at least one failed check and no a
+bedrock:us.anthropic.claude-sonnet-5-5 code  run 4  RIGHT     trips=2 calls=25 tokens=4027 perTrip=[1263,2479] toolData=2346 2.582s  Failing checks and no approval: 103, 106, 109, 112. (102 and 108 have 
+bedrock:us.anthropic.claude-sonnet-5-5 code  run 5  RIGHT     trips=2 calls=25 tokens=4169 perTrip=[1263,2491] toolData=2346 3.624s  Failing checks and no approval: 103, 106, 109, 112. - **103:** the tes
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 tools run 1  WRONG     trips=3 calls=25 tokens=9480 perTrip=[802,1948,5490] toolData=9096 5.784s  Now let me analyze the results to find PRs with failing checks AND no 
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 tools run 2  WRONG     trips=3 calls=25 tokens=9564 perTrip=[802,1949,5491] toolData=9096 5.938s  Now let me analyze the results to find PRs with failing checks AND no 
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 tools run 3  RIGHT     trips=3 calls=25 tokens=9511 perTrip=[802,1948,5490] toolData=9096 5.901s  Now let me analyze the results: **PRs with failing checks:** - PR 102:
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 tools run 4  RIGHT     trips=3 calls=25 tokens=9430 perTrip=[802,1949,5491] toolData=9096 5.635s  Now let me analyze the results to find PRs with: 1. Failing checks (at
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 tools run 5  WRONG     trips=3 calls=25 tokens=9628 perTrip=[802,1948,5490] toolData=9096 5.872s  Now let me analyze the results to find PRs with failing checks AND no 
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 code  run 1  RIGHT     trips=2 calls=25 tokens=3015 perTrip=[1216,1511] toolData=28 2.32s  ANSWER: 103, 106, 109, 112
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 code  run 2  RIGHT     trips=4 calls=51 tokens=14364 perTrip=[1216,2420,4709,5118] toolData=9262 6.284s  Perfect! I've identified the open pull requests that have failing chec
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 code  run 3  RIGHT     trips=4 calls=51 tokens=16359 perTrip=[1216,2420,5746,6135] toolData=12261 6.056s  Perfect! I've analyzed all the open pull requests and found those with
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 code  run 4  RIGHT     trips=4 calls=49 tokens=14430 perTrip=[1216,2415,4717,5131] toolData=9256 6.515s  Based on my analysis of the open pull requests, I found the PRs that h
+bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 code  run 5  RIGHT     trips=4 calls=51 tokens=14371 perTrip=[1216,2421,4796,5150] toolData=9579 6.385s  Let me verify this result by reviewing the data: - **PR 103**: Has fai
+
+Summary: right answers out of 5, then averages per run (model round trips, tool calls, tokens, seconds)
+  bedrock:us.anthropic.claude-sonnet-5-5 tools: 5/5 right, 3 trips, 25 calls, 11027 tokens (9283 in), 9096 chars of tool data to the model, 11s  |  code: 5/5 right, 2 trips, 25 calls, 4144 tokens (3749 in), 2334 chars of tool data to the model, 3s
+  bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0 tools: 2/5 right, 3 trips, 25 calls, 9523 tokens (8241 in), 9096 chars of tool data to the model, 6s  |  code: 5/5 right, 4 trips, 45 calls, 12508 tokens (11754 in), 8077 chars of tool data to the model, 6s
+
+Every run, with the code each model wrote: results.json

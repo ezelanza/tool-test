@@ -12,6 +12,8 @@ import { PULL_REQUESTS, CHECKS, REVIEWS } from "./data.mjs";
 
 const QUESTION =
   "Which open pull requests have failing checks and no approving review? Answer with the PR numbers.";
+// The same in both modes: one language, and a last line the grader can read.
+const SYSTEM = "Answer in English. End your answer with one line: ANSWER: followed by the pull request numbers, comma-separated.";
 
 // The same three tools in both modes. `calls` records every call, so the grader can tell a lookup from a guess.
 function repoTools(calls) {
@@ -50,7 +52,10 @@ function repoTools(calls) {
 // any other name is an Ollama model.
 function pickModel(name, env) {
   if (name.startsWith("bedrock:")) {
-    const bedrock = createAmazonBedrock({ region: env.AWS_REGION ?? "us-east-1", apiKey: env.AWS_BEARER_TOKEN_BEDROCK });
+    const bedrock = createAmazonBedrock({
+      region: env.AWS_REGION ?? "us-east-1", apiKey: env.AWS_BEARER_TOKEN_BEDROCK,
+      ...(env.BEDROCK_URL && { baseURL: env.BEDROCK_URL }), // behind a proxy: relay.mjs
+    });
     return bedrock(name.slice("bedrock:".length));
   }
   const ollama = createOpenAICompatible({ name: "ollama", baseURL: env.OLLAMA_URL ?? "http://127.0.0.1:11434/v1" });
@@ -71,11 +76,15 @@ export default {
 
     const t = Date.now();
     try {
-      const r = await generateText({ model, prompt: QUESTION, tools, stopWhen: stepCountIs(30) });
+      const r = await generateText({ model, system: SYSTEM, prompt: QUESTION, tools, stopWhen: stepCountIs(30) });
       const code = r.steps.flatMap((s) => s.toolCalls).filter((c) => c.toolName === "codemode").map((c) => c.input?.code);
       return Response.json({
         mode, answer: r.text, calls, steps: r.steps.length,
         tokens: r.totalUsage?.totalTokens, seconds: (Date.now() - t) / 1000, code,
+        inputTokens: r.totalUsage?.inputTokens, outputTokens: r.totalUsage?.outputTokens,
+        // what each trip sent to the model, and how much tool data came back into the conversation
+        tripInputTokens: r.steps.map((s) => s.usage?.inputTokens),
+        toolDataChars: r.steps.flatMap((s) => s.toolResults).reduce((n, tr) => n + JSON.stringify(tr.output ?? "").length, 0),
       });
     } catch (e) {
       return Response.json({ mode, error: String(e?.message ?? e).slice(0, 300), calls, seconds: (Date.now() - t) / 1000 });

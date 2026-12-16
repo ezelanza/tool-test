@@ -1,0 +1,2790 @@
+[
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "tools",
+    "answer": "Four open PRs have a failing check and no approving review: 103, 106, 109 and 112.\n\n| PR | Failing checks | Reviews | Result |\n|---|---|---|---|\n| 101 | None | Approved | No |\n| 102 | tests | Approved | No, it's approved |\n| 103 | tests | None | **Yes** |\n| 104 | None | None | No |\n| 105 | None yet (tests and lint still running) | None | No |\n| 106 | build, tests | Changes requested | **Yes** |\n| 107 | None | Approved | No |\n| 108 | lint | Approved | No, it's approved |\n| 109 | tests, lint | None | **Yes** |\n| 110 | None | Changes requested | No |\n| 111 | None yet (tests still running) | Approved | No |\n| 112 | lint | Comment only | **Yes** |\n\nI counted only completed checks with a failure conclusion as failing. PRs 105 and 111 have checks still in progress, so I left them out.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 11132,
+    "seconds": 11.341,
+    "code": [],
+    "inputTokens": 9283,
+    "outputTokens": 1849,
+    "tripInputTokens": [
+      687,
+      2087,
+      6509
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "tools",
+    "answer": "Four open PRs have a failing check and no approving review: 103, 106, 109 and 112.\n\n| PR | Failing checks | Reviews |\n|---|---|---|\n| 102 | tests | Approved by mo, so excluded |\n| 103 | tests | None |\n| 106 | build, tests | Changes requested by gus, no approval |\n| 108 | lint | Approved by ben, so excluded |\n| 109 | tests, lint | None |\n| 112 | lint | Comment only from kai, no approval |\n\nThe other PRs have no failing checks. PRs 101, 104, 107 and 110 passed all checks. PRs 105 and 111 still have checks running and none failed.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 11026,
+    "seconds": 10.99,
+    "code": [],
+    "inputTokens": 9283,
+    "outputTokens": 1743,
+    "tripInputTokens": [
+      687,
+      2087,
+      6509
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "tools",
+    "answer": "PRs 103, 106, 109 and 112 have a failing check and no approving review.\n\n| PR | Failing checks | Reviews | Result |\n|---|---|---|---|\n| 101 | None | Approved | Excluded |\n| 102 | tests | Approved | Excluded, because it is approved |\n| 103 | tests | None | **Included** |\n| 104 | None | None | Excluded, because checks pass |\n| 105 | None (tests and lint still running) | None | Excluded, because nothing has failed yet |\n| 106 | build, tests | Changes requested | **Included** |\n| 107 | None | Approved | Excluded |\n| 108 | lint | Approved | Excluded, because it is approved |\n| 109 | tests, lint | None | **Included** |\n| 110 | None | Changes requested | Excluded, because checks pass |\n| 111 | None (tests still running) | Approved | Excluded |\n| 112 | lint | Commented only | **Included** |\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 11137,
+    "seconds": 10.948,
+    "code": [],
+    "inputTokens": 9283,
+    "outputTokens": 1854,
+    "tripInputTokens": [
+      687,
+      2087,
+      6509
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "tools",
+    "answer": "Four open PRs have a failing check and no approving review: 103, 106, 109 and 112.\n\n| PR | Failing checks | Reviews | Result |\n|---|---|---|---|\n| 102 | tests | Approved by mo | Excluded, approved |\n| 103 | tests | None | Included |\n| 106 | build, tests | Changes requested by gus | Included |\n| 108 | lint | Approved by ben | Excluded, approved |\n| 109 | tests, lint | None | Included |\n| 112 | lint | Comment only from kai | Included |\n\nPRs 101, 104, 107 and 110 have no failing checks. PR 105 has no failures, but its tests and lint are still running. PR 111 has no failures either, but its tests are still running.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 10781,
+    "seconds": 9.206,
+    "code": [],
+    "inputTokens": 9283,
+    "outputTokens": 1498,
+    "tripInputTokens": [
+      687,
+      2087,
+      6509
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "tools",
+    "answer": "Four open PRs have a failing check and no approving review: 103, 106, 109 and 112.\n\nSix PRs have at least one completed check with a failure conclusion: 102, 103, 106, 108, 109 and 112. Two of those have an approval, so I excluded them:\n- **102:** `tests` failed, but mo approved it.\n- **108:** `lint` failed, but ben approved it.\n\nThe other four have no approval:\n- **103:** `tests` failed, and it has no reviews.\n- **106:** `build` and `tests` failed. The only review is changes requested by gus.\n- **109:** `tests` and `lint` failed, and it has no reviews.\n- **112:** `lint` failed. The only review is a comment from kai.\n\nPR 105 and PR 111 each have a check still in progress and no failures so far, so I didn't count them.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 11058,
+    "seconds": 11.177,
+    "code": [],
+    "inputTokens": 9283,
+    "outputTokens": 1775,
+    "tripInputTokens": [
+      687,
+      2087,
+      6509
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "code",
+    "answer": "Failing checks and no approval: 103, 106, 109, 112.\n\n- **103:** the tests check failed, and it has no reviews.\n- **106:** the build and tests checks failed. The only review requests changes.\n- **109:** the tests and lint checks failed, and it has no reviews.\n- **112:** the lint check failed. The only review is a comment.\n\nI left out 102 and 108 because each has an approving review. I also left out 105, whose checks are still running with none failed.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 2,
+    "tokens": 4136,
+    "seconds": 3.709,
+    "code": [
+      "async () => {\nconst prs = await codemode.listPullRequests({});\nconst out = [];\nfor (const p of prs) {\n  const [c, r] = await Promise.all([codemode.getChecks({number:p.number}), codemode.getReviews({number:p.number})]);\n  out.push({n:p.number, state:p.state, draft:p.draft, checks:c.map(x=>[x.name,x.status,x.conclusion]), reviews:r.map(x=>[x.user,x.state,x.submitted_at])});\n}\nreturn out;\n}"
+    ],
+    "inputTokens": 3742,
+    "outputTokens": 394,
+    "tripInputTokens": [
+      1263,
+      2479
+    ],
+    "toolDataChars": 2286
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "code",
+    "answer": "Failing checks and no approval: 103, 106, 109, 112.\n\n- **103:** the tests check failed, and it has no reviews.\n- **106:** the build and tests checks failed. Its only review requested changes.\n- **109:** the tests and lint checks failed, and it has no reviews.\n- **112:** the lint check failed. Its only review is a comment, not an approval.\n\nI left out 102 and 108 because each has an approving review. I also left out 105 and 111 because their checks are still running and none has failed yet.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 2,
+    "tokens": 4174,
+    "seconds": 3.514,
+    "code": [
+      "async () => {\nconst prs = await codemode.listPullRequests({});\nconst out = [];\nfor (const pr of prs) {\n  const [checks, reviews] = await Promise.all([codemode.getChecks({number: pr.number}), codemode.getReviews({number: pr.number})]);\n  out.push({number: pr.number, state: pr.state, draft: pr.draft, checks: checks.map(c=>[c.name,c.status,c.conclusion]), reviews: reviews.map(r=>[r.user,r.state,r.submitted_at])});\n}\nreturn out;\n}"
+    ],
+    "inputTokens": 3754,
+    "outputTokens": 420,
+    "tripInputTokens": [
+      1263,
+      2491
+    ],
+    "toolDataChars": 2346
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "code",
+    "answer": "PRs 103, 106, 109 and 112 each have at least one failed check and no approving review.\n\n- **103:** the tests check failed, and it has no reviews.\n- **106:** the build and tests checks failed. Its only review requested changes.\n- **109:** the tests and lint checks failed, and it has no reviews.\n- **112:** the lint check failed. Its only review is a comment, not an approval.\n\nI left out 102 and 108 because each has an approval, even though they have failing checks. I also left out 105 and 111, whose checks are still running and haven't failed.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 2,
+    "tokens": 4213,
+    "seconds": 3.701,
+    "code": [
+      "async () => {\nconst prs = await codemode.listPullRequests({});\nconst out = [];\nfor (const pr of prs) {\n  const [checks, reviews] = await Promise.all([codemode.getChecks({number: pr.number}), codemode.getReviews({number: pr.number})]);\n  out.push({number: pr.number, state: pr.state, draft: pr.draft, checks: checks.map(c=>[c.name,c.status,c.conclusion]), reviews: reviews.map(r=>[r.user,r.state,r.submitted_at])});\n}\nreturn out;\n}"
+    ],
+    "inputTokens": 3754,
+    "outputTokens": 459,
+    "tripInputTokens": [
+      1263,
+      2491
+    ],
+    "toolDataChars": 2346
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "code",
+    "answer": "Failing checks and no approval: 103, 106, 109, 112. (102 and 108 have failing checks but also have an approval.)\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 2,
+    "tokens": 4027,
+    "seconds": 2.582,
+    "code": [
+      "async () => {\nconst prs = await codemode.listPullRequests({});\nconst out = [];\nfor (const p of prs) {\n  const [c, r] = await Promise.all([codemode.getChecks({number:p.number}), codemode.getReviews({number:p.number})]);\n  out.push({number:p.number, state:p.state, draft:p.draft, checks:c.map(x=>[x.name,x.status,x.conclusion]), reviews:r.map(x=>[x.user,x.state,x.submitted_at])});\n}\nreturn out;\n}"
+    ],
+    "inputTokens": 3742,
+    "outputTokens": 285,
+    "tripInputTokens": [
+      1263,
+      2479
+    ],
+    "toolDataChars": 2346
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "mode": "code",
+    "answer": "Failing checks and no approval: 103, 106, 109, 112.\n\n- **103:** the tests check failed, and it has no reviews.\n- **106:** the build and tests checks failed. Its only review requests changes.\n- **109:** the tests and lint checks failed, and it has no reviews.\n- **112:** the lint check failed. Its only review is a comment.\n\nI excluded 102 and 108 because each has an approval. I also excluded 105 and 111, whose checks are still running with none failed so far.\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 2,
+    "tokens": 4169,
+    "seconds": 3.624,
+    "code": [
+      "async () => {\nconst prs = await codemode.listPullRequests({});\nconst out = [];\nfor (const pr of prs) {\n  const [checks, reviews] = await Promise.all([codemode.getChecks({number: pr.number}), codemode.getReviews({number: pr.number})]);\n  out.push({number: pr.number, state: pr.state, draft: pr.draft, checks: checks.map(c=>[c.name,c.status,c.conclusion]), reviews: reviews.map(r=>[r.user,r.state,r.submitted_at])});\n}\nreturn out;\n}"
+    ],
+    "inputTokens": 3754,
+    "outputTokens": 415,
+    "tripInputTokens": [
+      1263,
+      2491
+    ],
+    "toolDataChars": 2346
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "tools",
+    "answer": "Now let me analyze the results to find PRs with failing checks AND no approving review:\n\n**PR 101**: All checks pass ✓, has approved review → exclude\n**PR 102**: Tests failing ✗, has approved review → exclude (has approval)\n**PR 103**: Tests failing ✗, no reviews → **INCLUDE**\n**PR 104**: All checks pass ✓ → exclude\n**PR 105**: Tests in progress, no failures yet → exclude\n**PR 106**: Build and tests failing ✗, has CHANGES_REQUESTED → exclude (not approved, but that's different from no approval)\n**PR 107**: All checks pass ✓ → exclude\n**PR 108**: Lint failing ✗, has approved review → exclude (has approval)\n**PR 109**: Tests and lint failing ✗, no reviews → **INCLUDE**\n**PR 110**: All checks pass ✓ → exclude\n**PR 111**: Tests in progress → exclude\n**PR 112**: Lint failing ✗, has COMMENTED review (not approved) → **INCLUDE**\n\nANSWER: 103, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 9480,
+    "seconds": 5.784,
+    "code": [],
+    "inputTokens": 8240,
+    "outputTokens": 1240,
+    "tripInputTokens": [
+      802,
+      1948,
+      5490
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "tools",
+    "answer": "Now let me analyze the results to find PRs with failing checks AND no approving review:\n\n**Failing checks identified:**\n- PR 102: tests failure\n- PR 103: tests failure\n- PR 106: build and tests failure\n- PR 109: tests and lint failure\n- PR 110: lint failure\n- PR 112: lint failure\n\n**Reviews analysis:**\n- PR 101: Has APPROVED review (mo) - exclude\n- PR 102: Has APPROVED review (mo) - exclude\n- PR 103: No reviews - **MATCH** (has failing checks + no approving review)\n- PR 104: No failing checks - exclude\n- PR 105: No failing checks (in progress) - exclude\n- PR 106: Has CHANGES_REQUESTED (gus), no approval - **MATCH** (has failing checks + no approving review)\n- PR 107: Has APPROVED review (mo) - exclude\n- PR 108: Has APPROVED review (ben) - exclude\n- PR 109: No reviews - **MATCH** (has failing checks + no approving review)\n- PR 110: Has CHANGES_REQUESTED (dina), no approval - **MATCH** (has failing checks + no approving review)\n- PR 111: Has APPROVED review (mo) - exclude\n- PR 112: Has COMMENTED review (kai), no approval - **MATCH** (has failing checks + no approving review)\n\nANSWER: 103, 106, 109, 110, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 9564,
+    "seconds": 5.938,
+    "code": [],
+    "inputTokens": 8242,
+    "outputTokens": 1322,
+    "tripInputTokens": [
+      802,
+      1949,
+      5491
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "tools",
+    "answer": "Now let me analyze the results:\n\n**PRs with failing checks:**\n- PR 102: tests failure\n- PR 103: tests failure\n- PR 106: build and tests failure\n- PR 109: tests and lint failure\n- PR 110: lint failure\n- PR 112: lint failure\n\n**PRs with failing checks AND no approving reviews:**\n- PR 103: has failing tests, no reviews\n- PR 106: has failing checks (build and tests), only has CHANGES_REQUESTED (from gus)\n- PR 109: has failing checks (tests and lint), no reviews\n\nLet me verify this analysis:\n- **PR 102**: Failing tests ✓, but has approving review from mo ✗\n- **PR 103**: Failing tests ✓, no reviews ✓\n- **PR 106**: Failing checks ✓, has CHANGES_REQUESTED (not approved) ✓\n- **PR 109**: Failing checks ✓, no reviews ✓\n- **PR 110**: Failing lint ✓, but has approving review from mo ✗\n- **PR 112**: Failing lint ✓, only has COMMENTED (not approved) ✓\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 9511,
+    "seconds": 5.901,
+    "code": [],
+    "inputTokens": 8240,
+    "outputTokens": 1271,
+    "tripInputTokens": [
+      802,
+      1948,
+      5490
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "tools",
+    "answer": "Now let me analyze the results to find PRs with:\n1. Failing checks (at least one check with conclusion \"failure\")\n2. No approving reviews (no review with state \"APPROVED\")\n\nHere's what I found:\n\n**PR 102**: Failing tests check, but HAS an approving review (mo) - excluded\n**PR 103**: Failing tests check, NO approving reviews ✓\n**PR 106**: Failing build and tests checks, but HAS a CHANGES_REQUESTED review (not an approval) - no approving reviews ✓\n**PR 109**: Failing tests and lint checks, but HAS a CHANGES_REQUESTED review (not an approval) - no approving reviews ✓\n**PR 112**: Failing lint check, but HAS a COMMENTED review (not an approval) - no approving reviews ✓\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 9430,
+    "seconds": 5.635,
+    "code": [],
+    "inputTokens": 8242,
+    "outputTokens": 1188,
+    "tripInputTokens": [
+      802,
+      1949,
+      5491
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "tools",
+    "answer": "Now let me analyze the results to find PRs with failing checks AND no approving reviews:\n\n**PR Analysis:**\n\n1. **PR 101**: Checks: All passing ✓ | Reviews: APPROVED ✓ | Not included\n2. **PR 102**: Checks: Tests failing ✗ | Reviews: APPROVED ✓ | Not included (has approval)\n3. **PR 103**: Checks: Tests failing ✗ | Reviews: None | ✓ Included\n4. **PR 104**: Checks: All passing ✓ | Reviews: None | Not included\n5. **PR 105**: Checks: Tests/lint in progress | Reviews: None | Not included (not all checks failed)\n6. **PR 106**: Checks: Build & tests failing ✗ | Reviews: CHANGES_REQUESTED | ✓ Included (no approval)\n7. **PR 107**: Checks: All passing ✓ | Reviews: APPROVED ✓ | Not included\n8. **PR 108**: Checks: All passing ✓ | Reviews: APPROVED ✓ | Not included\n9. **PR 109**: Checks: Lint failing ✗ | Reviews: None | ✓ Included\n10. **PR 110**: Checks: Tests & lint failing ✗ | Reviews: CHANGES_REQUESTED | ✓ Included (no approval)\n11. **PR 111**: Checks: All passing ✓ | Reviews: APPROVED ✓ | Not included\n12. **PR 112**: Checks: Lint failing ✗ | Reviews: COMMENTED | ✓ Included (no approval)\n\nANSWER: 103, 106, 109, 110, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 3,
+    "tokens": 9628,
+    "seconds": 5.872,
+    "code": [],
+    "inputTokens": 8240,
+    "outputTokens": 1388,
+    "tripInputTokens": [
+      802,
+      1948,
+      5490
+    ],
+    "toolDataChars": 9096
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "code",
+    "answer": "ANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 2,
+    "tokens": 3015,
+    "seconds": 2.32,
+    "code": [
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  \n  const results = [];\n  \n  for (const pr of prs) {\n    const checks = await codemode.getChecks({ number: pr.number });\n    const reviews = await codemode.getReviews({ number: pr.number });\n    \n    // Check if there are failing checks\n    const hasFailingCheck = checks.some(check => check.conclusion === \"failure\");\n    \n    // Check if there are no approving reviews\n    const hasApprovingReview = reviews.some(review => review.state === \"APPROVED\");\n    \n    if (hasFailingCheck && !hasApprovingReview) {\n      results.push(pr.number);\n    }\n  }\n  \n  return results;\n}\n"
+    ],
+    "inputTokens": 2727,
+    "outputTokens": 288,
+    "tripInputTokens": [
+      1216,
+      1511
+    ],
+    "toolDataChars": 28
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "code",
+    "answer": "Perfect! I've identified the open pull requests that have failing checks and no approving reviews.\n\nHere's what I found:\n- **PR #102**: Has a failing test check, but has an approving review from mo (excluded)\n- **PR #103**: Has a failing test check and no approving reviews ✓\n- **PR #106**: Has failing build and test checks and no approving reviews ✓\n- **PR #108**: Has a failing lint check, but has an approving review from ben (excluded)\n- **PR #109**: Has failing test and lint checks and no approving reviews ✓\n- **PR #112**: Has a failing lint check and no approving reviews ✓\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      },
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 4,
+    "tokens": 14364,
+    "seconds": 6.284,
+    "code": [
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  return prs;\n}\n",
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const prNumbers = prs.map(pr => pr.number);\n  \n  const checksPromises = prNumbers.map(num => codemode.getChecks({ number: num }));\n  const reviewsPromises = prNumbers.map(num => codemode.getReviews({ number: num }));\n  \n  const allChecks = await Promise.all(checksPromises);\n  const allReviews = await Promise.all(reviewsPromises);\n  \n  return { prNumbers, allChecks, allReviews };\n}\n",
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const prNumbers = prs.map(pr => pr.number);\n  \n  const checksPromises = prNumbers.map(num => codemode.getChecks({ number: num }));\n  const reviewsPromises = prNumbers.map(num => codemode.getReviews({ number: num }));\n  \n  const allChecks = await Promise.all(checksPromises);\n  const allReviews = await Promise.all(reviewsPromises);\n  \n  const result = [];\n  \n  for (let i = 0; i < prNumbers.length; i++) {\n    const prNum = prNumbers[i];\n    const checks = allChecks[i];\n    const reviews = allReviews[i];\n    \n    // Check if any check has failed conclusion\n    const hasFailingCheck = checks.some(check => check.conclusion === \"failure\");\n    \n    // Check if there's any approving review\n    const hasApprovingReview = reviews.some(review => review.state === \"APPROVED\");\n    \n    if (hasFailingCheck && !hasApprovingReview) {\n      result.push(prNum);\n    }\n  }\n  \n  return result;\n}\n"
+    ],
+    "inputTokens": 13463,
+    "outputTokens": 901,
+    "tripInputTokens": [
+      1216,
+      2420,
+      4709,
+      5118
+    ],
+    "toolDataChars": 9262
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "code",
+    "answer": "Perfect! I've analyzed all the open pull requests and found those with failing checks and no approving reviews.\n\nThe analysis shows:\n- **PR 103** (Cache tool schemas between turns): Has failing tests, no approving reviews\n- **PR 106** (Limit agent steps per request): Has failing build and tests, no approving reviews\n- **PR 109** (Validate tool arguments with Zod): Has failing tests and lint, no approving reviews\n- **PR 112** (Run evals on every merge): Has failing lint, no approving reviews\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      },
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 4,
+    "tokens": 16359,
+    "seconds": 6.056,
+    "code": [
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  return prs;\n}\n",
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const checksPromises = prs.map(pr => codemode.getChecks({ number: pr.number }));\n  const reviewsPromises = prs.map(pr => codemode.getReviews({ number: pr.number }));\n  \n  const allChecks = await Promise.all(checksPromises);\n  const allReviews = await Promise.all(reviewsPromises);\n  \n  return {\n    prs,\n    allChecks,\n    allReviews\n  };\n}\n",
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const checksPromises = prs.map(pr => codemode.getChecks({ number: pr.number }));\n  const reviewsPromises = prs.map(pr => codemode.getReviews({ number: pr.number }));\n  \n  const allChecks = await Promise.all(checksPromises);\n  const allReviews = await Promise.all(reviewsPromises);\n  \n  const result = [];\n  \n  for (let i = 0; i < prs.length; i++) {\n    const pr = prs[i];\n    const checks = allChecks[i];\n    const reviews = allReviews[i];\n    \n    // Check if any check has failed\n    const hasFailingCheck = checks.some(check => check.conclusion === \"failure\");\n    \n    // Check if there are any approving reviews\n    const hasApproval = reviews.some(review => review.state === \"APPROVED\");\n    \n    if (hasFailingCheck && !hasApproval) {\n      result.push(pr.number);\n    }\n  }\n  \n  return result;\n}\n"
+    ],
+    "inputTokens": 15517,
+    "outputTokens": 842,
+    "tripInputTokens": [
+      1216,
+      2420,
+      5746,
+      6135
+    ],
+    "toolDataChars": 12261
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "code",
+    "answer": "Based on my analysis of the open pull requests, I found the PRs that have failing checks and no approving reviews by:\n\n1. Checking each PR for failing checks (checks with `conclusion: \"failure\"`)\n2. Verifying that there are no reviews with `state: \"APPROVED\"`\n\nThe pull requests that meet both criteria are:\n- **PR #103**: \"Cache tool schemas between turns\" - has failing tests check, no approving reviews\n- **PR #106**: \"Limit agent steps per request\" - has failing build and tests checks, only has a \"CHANGES_REQUESTED\" review\n- **PR #109**: \"Validate tool arguments with Zod\" - has failing tests and lint checks, no approving reviews\n- **PR #112**: \"Run evals on every merge\" - has failing lint check, only has a comment review\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      }
+    ],
+    "steps": 4,
+    "tokens": 14430,
+    "seconds": 6.515,
+    "code": [
+      "async () => {\n  const prs = await codemode.listPullRequests({});\n  return prs;\n}\n",
+      "async () => {\n  const prNumbers = [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112];\n  \n  const checksPromises = prNumbers.map(num => codemode.getChecks({ number: num }));\n  const reviewsPromises = prNumbers.map(num => codemode.getReviews({ number: num }));\n  \n  const allChecks = await Promise.all(checksPromises);\n  const allReviews = await Promise.all(reviewsPromises);\n  \n  return {\n    prNumbers,\n    checks: allChecks,\n    reviews: allReviews\n  };\n}\n",
+      "async () => {\n  const prNumbers = [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112];\n  \n  const checksPromises = prNumbers.map(num => codemode.getChecks({ number: num }));\n  const reviewsPromises = prNumbers.map(num => codemode.getReviews({ number: num }));\n  \n  const allChecks = await Promise.all(checksPromises);\n  const allReviews = await Promise.all(reviewsPromises);\n  \n  const result = [];\n  \n  for (let i = 0; i < prNumbers.length; i++) {\n    const prNum = prNumbers[i];\n    const checks = allChecks[i];\n    const reviews = allReviews[i];\n    \n    // Check if any check has failed\n    const hasFailingCheck = checks.some(check => check.conclusion === \"failure\");\n    \n    // Check if there's any APPROVED review\n    const hasApprovingReview = reviews.some(review => review.state === \"APPROVED\");\n    \n    if (hasFailingCheck && !hasApprovingReview) {\n      result.push(prNum);\n    }\n  }\n  \n  return result;\n}\n"
+    ],
+    "inputTokens": 13479,
+    "outputTokens": 951,
+    "tripInputTokens": [
+      1216,
+      2415,
+      4717,
+      5131
+    ],
+    "toolDataChars": 9256
+  },
+  {
+    "model": "bedrock:us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "mode": "code",
+    "answer": "Let me verify this result by reviewing the data:\n\n- **PR 103**: Has failing tests check, no reviews → ✓ Matches criteria\n- **PR 106**: Has failing build and tests checks, only has \"CHANGES_REQUESTED\" (not approved) → ✓ Matches criteria\n- **PR 109**: Has failing tests and lint checks, no reviews → ✓ Matches criteria\n- **PR 112**: Has failing lint check, only has \"COMMENTED\" (not approved) → ✓ Matches criteria\n\nANSWER: 103, 106, 109, 112",
+    "calls": [
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      },
+      {
+        "tool": "listPullRequests"
+      },
+      {
+        "tool": "getChecks",
+        "number": 101
+      },
+      {
+        "tool": "getChecks",
+        "number": 102
+      },
+      {
+        "tool": "getChecks",
+        "number": 103
+      },
+      {
+        "tool": "getChecks",
+        "number": 104
+      },
+      {
+        "tool": "getChecks",
+        "number": 105
+      },
+      {
+        "tool": "getChecks",
+        "number": 106
+      },
+      {
+        "tool": "getChecks",
+        "number": 107
+      },
+      {
+        "tool": "getChecks",
+        "number": 108
+      },
+      {
+        "tool": "getChecks",
+        "number": 109
+      },
+      {
+        "tool": "getChecks",
+        "number": 110
+      },
+      {
+        "tool": "getChecks",
+        "number": 111
+      },
+      {
+        "tool": "getChecks",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 112
+      },
+      {
+        "tool": "getReviews",
+        "number": 101
+      },
+      {
+        "tool": "getReviews",
+        "number": 102
+      },
+      {
+        "tool": "getReviews",
+        "number": 103
+      },
+      {
+        "tool": "getReviews",
+        "number": 104
+      },
+      {
+        "tool": "getReviews",
+        "number": 105
+      },
+      {
+        "tool": "getReviews",
+        "number": 106
+      },
+      {
+        "tool": "getReviews",
+        "number": 107
+      },
+      {
+        "tool": "getReviews",
+        "number": 108
+      },
+      {
+        "tool": "getReviews",
+        "number": 109
+      },
+      {
+        "tool": "getReviews",
+        "number": 110
+      },
+      {
+        "tool": "getReviews",
+        "number": 111
+      }
+    ],
+    "steps": 4,
+    "tokens": 14371,
+    "seconds": 6.385,
+    "code": [
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  return prs;\n}\n",
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const checksAndReviews = await Promise.all(\n    prs.map(async (pr) => {\n      const checks = await codemode.getChecks({ number: pr.number });\n      const reviews = await codemode.getReviews({ number: pr.number });\n      return {\n        number: pr.number,\n        checks,\n        reviews\n      };\n    })\n  );\n  return checksAndReviews;\n}\n",
+      "\nasync () => {\n  const prs = await codemode.listPullRequests({});\n  const checksAndReviews = await Promise.all(\n    prs.map(async (pr) => {\n      const checks = await codemode.getChecks({ number: pr.number });\n      const reviews = await codemode.getReviews({ number: pr.number });\n      return {\n        number: pr.number,\n        checks,\n        reviews\n      };\n    })\n  );\n  \n  // Filter for PRs with failing checks and no approving review\n  const result = checksAndReviews.filter(item => {\n    // Check if any check has failed\n    const hasFailingCheck = item.checks.some(check => check.conclusion === \"failure\");\n    \n    // Check if there are any approved reviews\n    const hasApprovalReview = item.reviews.some(review => review.state === \"APPROVED\");\n    \n    return hasFailingCheck && !hasApprovalReview;\n  });\n  \n  return result.map(item => item.number);\n}\n"
+    ],
+    "inputTokens": 13583,
+    "outputTokens": 788,
+    "tripInputTokens": [
+      1216,
+      2421,
+      4796,
+      5150
+    ],
+    "toolDataChars": 9579
+  }
+]

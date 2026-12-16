@@ -35,13 +35,26 @@ The first argument is the number of runs per model and mode. The rest are Ollama
 
 If you use an HTTP proxy, add `NO_PROXY='*'` before both commands, so the calls to Ollama and to the Worker stay local.
 
-To try one question in your browser while `wrangler dev` runs, open `http://127.0.0.1:8787/run?mode=code&model=qwen3:8b`. It returns the answer, every tool call, the code the model wrote, the model round trips and the tokens.
+### Hosted models on Amazon Bedrock
+
+Model names that start with `bedrock:` run on Amazon Bedrock, for example `bedrock:us.anthropic.claude-sonnet-5-5`. Put your Bedrock API key in `.dev.vars` (it's in `.gitignore`), then restart `wrangler dev`:
+
+```
+AWS_BEARER_TOKEN_BEDROCK=<your Bedrock API key>
+AWS_REGION=us-east-2
+```
+
+Behind an HTTP proxy, the local Workers runtime can't reach Bedrock, because it doesn't use `HTTPS_PROXY`. Run `node relay.mjs` in a third terminal and add `BEDROCK_URL=http://127.0.0.1:8788` to `.dev.vars`: the Worker then sends Bedrock requests to the relay, and the relay forwards them through your proxy.
+
+### One question in your browser
+
+To try one question in your browser while `wrangler dev` runs, open `http://127.0.0.1:8787/run?mode=code&model=qwen3:8b`. It returns the answer, every tool call, the code the model wrote, the model round trips, the tokens (in total and per trip) and how much tool data reached the model.
 
 ## How runs are graded
 
 | Grade | Meaning |
 |---|---|
-| RIGHT | Checked every pull request and named exactly 103, 106, 109 and 112 |
+| RIGHT | Checked every pull request and named exactly 103, 106, 109 and 112 on the `ANSWER:` line |
 | WRONG | Checked every pull request and named other numbers |
 | PARTIAL | Didn't check every pull request |
 | TEXT_CALL | Wrote a tool call as text instead of making it |
@@ -49,6 +62,8 @@ To try one question in your browser while `wrangler dev` runs, open `http://127.
 | NO_TOOL | Called no tool and named none |
 | TIMEOUT | No answer within 10 minutes (set `LIMIT` in seconds to change it) |
 | ERROR | The request failed, or the generated code didn't run |
+
+Both modes get the same system prompt: answer in English, and end with a line `ANSWER:` followed by the numbers. The grader reads only that line.
 
 `results.json` keeps every run, including the code each model wrote. `node compare.mjs --regrade` prints the summary again from it.
 
@@ -58,4 +73,5 @@ To try one question in your browser while `wrangler dev` runs, open `http://127.
 - `src/data.mjs`: the made-up repository.
 - `src/schemas.mjs`: the tools' output types. Code Mode turns them into the TypeScript the model reads. Without them every result is `unknown`, and the model guesses field names.
 - `compare.mjs`: runs the question N times per model and mode, grades each answer and prints a summary.
+- `relay.mjs`: only behind an HTTP proxy, forwards Bedrock requests through it.
 - `wrangler.jsonc`: the Worker config. `worker_loaders` is the binding Code Mode's sandbox needs.

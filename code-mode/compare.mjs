@@ -10,12 +10,14 @@ const dispatcher = new Agent({ headersTimeout: 0, bodyTimeout: 0 }); // the limi
 const RIGHT = [103, 106, 109, 112];
 const ALL = Array.from({ length: 12 }, (_, i) => 101 + i);
 
-// RIGHT: checked every PR and named exactly 103, 106, 109 and 112.
+// RIGHT: checked every PR and named exactly 103, 106, 109 and 112 on the ANSWER: line.
 export function grade(r) {
   if (r.error) return /timed out|timeout/i.test(r.error) ? "TIMEOUT" : "ERROR";
   const answer = r.answer ?? "";
   const checked = new Set(r.calls.filter((c) => c.tool === "getChecks").map((c) => c.number));
-  const named = [...new Set((answer.match(/\b1(0[1-9]|1[0-2])\b/g) ?? []).map(Number))].sort();
+  // The numbers on the ANSWER: line; without one, every PR number in the answer.
+  const line = answer.match(/ANSWER:\s*(.*)/i)?.[1] ?? answer;
+  const named = [...new Set((line.match(/\b1(0[1-9]|1[0-2])\b/g) ?? []).map(Number))].sort();
   if (r.calls.length === 0) {
     if (/\{\s*"name"\s*:\s*"[^"]+"\s*,\s*"(parameters|arguments)"/.test(answer)) return "TEXT_CALL"; // wrote a call as text
     return named.length ? "GUESSED" : "NO_TOOL";
@@ -31,7 +33,8 @@ function summary(rows, models, n) {
       const rs = rows.filter((r) => r.model === model && r.mode === mode);
       const avg = (f) => Math.round(rs.reduce((s, r) => s + (f(r) ?? 0), 0) / (rs.length || 1));
       return `${mode}: ${rs.filter((r) => grade(r) === "RIGHT").length}/${n} right, ${avg((r) => r.steps)} trips, ` +
-        `${avg((r) => r.calls.length)} calls, ${avg((r) => r.tokens)} tokens, ${avg((r) => r.seconds)}s`;
+        `${avg((r) => r.calls.length)} calls, ${avg((r) => r.tokens)} tokens (${avg((r) => r.inputTokens)} in), ` +
+        `${avg((r) => r.toolDataChars)} chars of tool data to the model, ${avg((r) => r.seconds)}s`;
     });
     console.log(`  ${model.padEnd(15)} ${line.join("  |  ")}`);
   }
@@ -68,7 +71,7 @@ async function main() {
         fs.writeFileSync("results.json", JSON.stringify(rows, null, 2));
         const said = (r.error ?? r.answer ?? "").replace(/\s+/g, " ").slice(0, 70);
         console.log(`${model.padEnd(15)} ${mode.padEnd(5)} run ${i}  ${grade(r).padEnd(9)} trips=${r.steps ?? "-"} ` +
-          `calls=${r.calls.length} tokens=${r.tokens ?? "-"} ${r.seconds}s  ${said}`);
+          `calls=${r.calls.length} tokens=${r.tokens ?? "-"} perTrip=[${r.tripInputTokens ?? ""}] toolData=${r.toolDataChars ?? "-"} ${r.seconds}s  ${said}`);
       }
     }
   }
